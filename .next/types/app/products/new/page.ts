@@ -1,4 +1,4 @@
-// File: /Users/akashprajapati/Desktop/fronetnd/src/app/products/new/page.js
+// File: /Users/akashprajapati/Desktop/newtask/fronetnd/src/app/products/new/page.js
 import * as entry from '../../../../../src/app/products/new/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
